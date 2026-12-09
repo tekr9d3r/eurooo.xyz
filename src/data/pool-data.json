@@ -1,66 +1,66 @@
 {
-  "updatedAt": "2026-12-08T19:50:17.555Z",
-  "eurUsdRate": 1.08599139,
+  "updatedAt": "2026-12-09T22:49:10.336Z",
+  "eurUsdRate": 1.0888645813994045,
   "pools": {
     "aaveEthereum": {
-      "apy": 2.23,
-      "tvl": 38732071,
+      "apy": 2.06,
+      "tvl": 38860052,
       "previousApy": 2.23,
-      "previousTvl": 38515142
+      "previousTvl": 38732071
     },
     "aaveBase": {
-      "apy": 1.14,
-      "tvl": 12532315,
-      "previousApy": 1.16,
-      "previousTvl": 12475760
+      "apy": 1.17,
+      "tvl": 12168811,
+      "previousApy": 1.14,
+      "previousTvl": 12532315
     },
     "aaveGnosis": {
-      "apy": 4.07,
-      "tvl": 10802347,
-      "previousApy": 4.08,
-      "previousTvl": 10792178
+      "apy": 3.86,
+      "tvl": 11096415,
+      "previousApy": 4.07,
+      "previousTvl": 10802347
     },
     "aaveAvalanche": {
-      "apy": 1.84,
-      "tvl": 863428,
-      "previousApy": 1.9,
-      "previousTvl": 850472
+      "apy": 2.11,
+      "tvl": 808466,
+      "previousApy": 1.84,
+      "previousTvl": 863428
     },
     "yoBase": {
-      "apy": 0.84,
-      "tvl": 451489,
-      "previousApy": 0.81,
-      "previousTvl": 454838
+      "apy": 0.95,
+      "tvl": 441420,
+      "previousApy": 0.84,
+      "previousTvl": 451489
     },
     "morphoGauntlet": {
-      "apy": 1.28,
-      "tvl": 842706,
+      "apy": 1.52,
+      "tvl": 505357,
       "previousApy": 1.28,
-      "previousTvl": 842621
+      "previousTvl": 842706
     },
     "morphoPrime": {
-      "apy": 5.61,
-      "tvl": 42991,
-      "previousApy": 5.67,
-      "previousTvl": 42987
+      "apy": 4.56,
+      "tvl": 42893,
+      "previousApy": 5.61,
+      "previousTvl": 42991
     },
     "morphoMoonwell": {
       "apy": 1.08,
-      "tvl": 676326,
-      "previousApy": 1.23,
-      "previousTvl": 675979
+      "tvl": 671461,
+      "previousApy": 1.08,
+      "previousTvl": 676326
     },
     "morphoSteakhouse": {
-      "apy": 0.86,
-      "tvl": 1066377,
-      "previousApy": 0.89,
-      "previousTvl": 1068947
+      "apy": 0.8,
+      "tvl": 1064414,
+      "previousApy": 0.86,
+      "previousTvl": 1066377
     },
     "morphoSteakhousePrime": {
-      "apy": 0.85,
-      "tvl": 1952605,
-      "previousApy": 0.89,
-      "previousTvl": 1952956
+      "apy": 0.8,
+      "tvl": 1944414,
+      "previousApy": 0.85,
+      "previousTvl": 1952605
     },
     "morphoSteakhouseEurcv": {
       "apy": 1.31,
@@ -70,21 +70,21 @@
     },
     "morphoSteakhousePrimeInstant": {
       "apy": 3,
-      "tvl": 149599415,
+      "tvl": 149420889,
       "previousApy": 3,
-      "previousTvl": 148209692
+      "previousTvl": 149599415
     },
     "fluidBase": {
-      "apy": 1.03,
-      "tvl": 1120935,
-      "previousApy": 1.04,
-      "previousTvl": 1122417
+      "apy": 1.05,
+      "tvl": 1114384,
+      "previousApy": 1.03,
+      "previousTvl": 1120935
     },
     "jupiterSolana": {
-      "apy": 2.34,
-      "tvl": 3232394,
-      "previousApy": 2.22,
-      "previousTvl": 3314248
+      "apy": 20.83,
+      "tvl": 2623453,
+      "previousApy": 2.34,
+      "previousTvl": 3232394
     },
     "etherfiOptimism": {
       "apy": 5.2,
@@ -94,9 +94,9 @@
     },
     "morphoKpkEure": {
       "apy": 3,
-      "tvl": 1277766,
+      "tvl": 1270745,
       "previousApy": 3,
-      "previousTvl": 1602416
+      "previousTvl": 1277766
     }
   }
 }
