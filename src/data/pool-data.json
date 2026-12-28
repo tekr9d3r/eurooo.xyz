@@ -88,9 +88,9 @@
     },
     "etherfiOptimism": {
       "apy": 5.14,
-      "tvl": 9800000,
-      "previousApy": 5.48,
-      "previousTvl": 9600000
+      "tvl": 10300000,
+      "previousApy": 5.14,
+      "previousTvl": 9800000
     },
     "morphoKpkEure": {
       "apy": 3,
